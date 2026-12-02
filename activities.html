@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities | Citi Gym</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body id="top">
+    <header class="site-header">
+        <h1 class="site-title">Citi Gym</h1>
+        <nav aria-label="Primary">
+            <ul class="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="activities.html" aria-current="page">Activities</a></li>
+                <li><a href="training.html">Training</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button type="button" id="theme-button" class="btn theme-button">Dark mode</button>
+    </header>
+
+    <main id="main" class="container">
+        <section class="section">
+            <h2>Our activities</h2>
+            <p>Choose an activity that suits your interests and fitness goals. Use the filters to find a class.</p>
+
+            <!-- ACTIVITY FILTER -->
+            <form id="activity-filter" class="filters">
+                <label for="activity-search">Search activities</label>
+                <input type="search" id="activity-search" placeholder="Search activities...">
+
+
+                <label for="filter-level">Select level</label>
+                <select id="filter-level" name="level">
+                    <option value="">All levels</option>
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="all">All abilities</option>
+                </select>
+
+                <button type="button" id="activity-clear" class="btn btn-secondary">Clear filters</button>
+            </form>
+
+            <p id="activity-message" class="message" aria-live="polite"></p>
+        </section>
+
+        <section id="activity-grid" class="grid">
+            <div class="card activity-card" data-category="cardio" data-duration="short" data-level="intermediate">
+                <img src="hiit-class.jpg" alt="People taking part in a group fitness workout">
+                <h3>HIIT</h3>
+                <p>High intensity interval training using short bursts of exercise and rest periods.</p>
+                <p><strong>Duration:</strong> 30 minutes</p>
+                <p><strong>Level:</strong> Intermediate</p>
+            </div>
+
+            <div class="card activity-card" data-category="cardio" data-duration="long" data-level="all">
+                <img src="spin-class.jpg" alt="Indoor cycling bikes in a spin class">
+                <h3>Spin</h3>
+                <p>An indoor cycling class with music and changes in pace.</p>
+                <p><strong>Duration:</strong> 45 minutes</p>
+                <p><strong>Level:</strong> All abilities</p>
+            </div>
+
+            <div class="card activity-card" data-category="strength" data-duration="long" data-level="all">
+                <img src="groupstrengh.jpg" alt="Weights and equipment used for strength training">
+                <h3>Group Strength</h3>
+                <p>A group session using simple exercises to build strength and improve fitness.</p>
+                <p><strong>Duration:</strong> 45 minutes</p>
+                <p><strong>Level:</strong> All abilities</p>
+            </div>
+
+            <div class="card activity-card" data-category="mind" data-duration="long" data-level="beginner">
+                <img src="yoga-class.jpg" alt="People taking part in a yoga class">
+                <h3>Yoga and Pilates</h3>
+                <p>Gentle exercises to improve flexibility, balance and body control.</p>
+                <p><strong>Duration:</strong> 45 minutes</p>
+                <p><strong>Level:</strong> Beginner friendly</p>
+            </div>
+
+            <div class="card activity-card" data-category="cardio" data-duration="Long" data-level="all">
+                <img src="burn.jpg" alt="Burn Training">
+                <h3>Burn</h3>
+                <p>Get ready to transform your fitness with our Burn class, including full-body exercises designed to push you to your limit and deliver powerful results!.</p>
+                <p><strong>Duration:</strong> 60 minutes</p>
+                <p><strong>Level:</strong> Beginner friendly</p>
+            </div>
+
+            
+            <div class="card activity-card" data-category="strength" data-duration="short" data-level="all">
+                <img src="independent.jpg" alt="Gym weights for independent training">
+                <h3>Independent Gym</h3>
+                <p>Use the cardio machines and weights for your own workout.</p>
+                <p><strong>Duration:</strong> Your choice</p>
+                <p><strong>Level:</strong> All abilities</p>
+            </div>
+
+            
+            <div class="card activity-card" data-category="strength" data-duration="short" data-level="intermediate">
+                <img src="coreAbs-jpg.png" alt="Core Training">
+                <h3>Core</h3>
+                <p>We’ve refreshed our Absolutely Abs class with some innovative.</p>
+                <p><strong>Duration:</strong>45 minutes </p>
+                <p><strong>Level:</strong> Intermediate</p>
+            </div>
+
+            
+            <div class="card activity-card" data-category="cadio" data-duration="short" data-level="beginner">
+                <img src="introduction.jpg" alt="Gym weights for independent training">
+                <h3>Introduction session </h3>
+                <p>An Introduction to are gym, indetails instructions on each machine and walk around of our facilities</p>
+                <p><strong>Duration:</strong> 30 minutes</p>
+                <p><strong>Level:</strong> Beginner</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p><a href="#top">Back to top</a></p>
+        <p>&copy; 2026 Citi Gym</p>
+    </footer>
+</body>
+</html>

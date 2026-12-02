@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Citi Gym</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body id="top">
+    <header class="site-header">
+        <h1 class="site-title">Citi Gym</h1>
+        <nav aria-label="Primary">
+            <ul class="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="training.html">Training</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+        <button type="button" id="theme-button" class="btn theme-button">Dark mode</button>
+    </header>
+
+    <main id="main" class="container">
+        <section class="section">
+            <h2>Contact Citi Gym</h2>
+            <p>If you have a question about membership, activities or training, please contact our team.</p>
+            <ul>
+                <li><strong>Address:</strong> Citi Gym, Strand Road, Derry, Ireland.</li>
+                <li><strong>Telephone:</strong> 02871 537 537</li>
+                <li><strong>Email:</strong> Contact@citigym.co.uk.</li>
+
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4576.20023135012!2d-7.322868594699824!3d55.006410077717454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x485fe1823a831909%3A0xf5068037f60f094e!2sPro%20Gym!5e0!3m2!1sen!2suk!4v1796205737058!5m2!1sen!2suk" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            
+           
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Send us a message</h2>
+            <form id="contact-form" class="contact-form">
+                <label for="contact-name">Your name</label>
+                <input type="text" id="contact-name" name="name" required>
+
+                <label for="contact-email">Your email</label>
+                <input type="email" id="contact-email" name="email" required>
+
+                <label for="contact-message">Your message</label>
+                <textarea id="contact-message" name="message" rows="5" required></textarea>
+
+                <button type="submit" class="btn">Send message</button>
+            </form>
+            <p id="form-message" class="message" aria-live="polite"></p>
+            <p class="small-note">Thanks for your message, we will be in touch as soon as possible</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p><a href="#top">Back to top</a></p>
+        <p>&copy; 2026 Citi Gym</p>
+    </footer>
+</body>
+</html>
